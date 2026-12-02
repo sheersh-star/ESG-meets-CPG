@@ -1,0 +1,440 @@
+[
+  {
+    "slug": "fruit",
+    "title": "Fruit",
+    "aisle": "Fresh Produce",
+    "storage": "ambient"
+  },
+  {
+    "slug": "vegetables",
+    "title": "Vegetables",
+    "aisle": "Fresh Produce",
+    "storage": "ambient"
+  },
+  {
+    "slug": "potatoes-and-root-veg",
+    "title": "Potatoes and root veg",
+    "aisle": "Fresh Produce",
+    "storage": "ambient"
+  },
+  {
+    "slug": "salad-and-herbs",
+    "title": "Salad and herbs",
+    "aisle": "Fresh Produce",
+    "storage": "chilled"
+  },
+  {
+    "slug": "packed-bread-and-rolls",
+    "title": "Packed bread and rolls",
+    "aisle": "Bakery",
+    "storage": "ambient"
+  },
+  {
+    "slug": "wraps-pittas-and-flatbreads",
+    "title": "Wraps, pittas and flatbreads",
+    "aisle": "Bakery",
+    "storage": "ambient"
+  },
+  {
+    "slug": "cakes-and-pastries",
+    "title": "Cakes and pastries",
+    "aisle": "Bakery",
+    "storage": "ambient"
+  },
+  {
+    "slug": "fresh-poultry",
+    "title": "Fresh poultry",
+    "aisle": "Meat, Poultry And Fish",
+    "storage": "chilled"
+  },
+  {
+    "slug": "beef-lamb-and-pork",
+    "title": "Beef, lamb and pork",
+    "aisle": "Meat, Poultry And Fish",
+    "storage": "chilled"
+  },
+  {
+    "slug": "mince-burgers-and-sausages",
+    "title": "Mince, burgers and sausages",
+    "aisle": "Meat, Poultry And Fish",
+    "storage": "chilled"
+  },
+  {
+    "slug": "bacon-and-cooked-meats",
+    "title": "Bacon and cooked meats",
+    "aisle": "Meat, Poultry And Fish",
+    "storage": "chilled"
+  },
+  {
+    "slug": "fish-and-seafood",
+    "title": "Fish and seafood",
+    "aisle": "Meat, Poultry And Fish",
+    "storage": "chilled"
+  },
+  {
+    "slug": "milk",
+    "title": "Milk",
+    "aisle": "Dairy And Eggs",
+    "storage": "chilled"
+  },
+  {
+    "slug": "eggs",
+    "title": "Eggs",
+    "aisle": "Dairy And Eggs",
+    "storage": "ambient"
+  },
+  {
+    "slug": "butter-and-spreads",
+    "title": "Butter and spreads",
+    "aisle": "Dairy And Eggs",
+    "storage": "chilled"
+  },
+  {
+    "slug": "cheese",
+    "title": "Cheese",
+    "aisle": "Dairy And Eggs",
+    "storage": "chilled"
+  },
+  {
+    "slug": "yogurt-and-desserts",
+    "title": "Yogurt and desserts",
+    "aisle": "Dairy And Eggs",
+    "storage": "chilled"
+  },
+  {
+    "slug": "cream",
+    "title": "Cream",
+    "aisle": "Dairy And Eggs",
+    "storage": "chilled"
+  },
+  {
+    "slug": "plant-based-dairy",
+    "title": "Plant-based dairy",
+    "aisle": "Dairy And Eggs",
+    "storage": "chilled"
+  },
+  {
+    "slug": "ready-meals",
+    "title": "Ready meals",
+    "aisle": "Chilled Convenience",
+    "storage": "chilled"
+  },
+  {
+    "slug": "sandwiches-wraps-and-meal-deal",
+    "title": "Sandwiches, wraps and meal deal",
+    "aisle": "Chilled Convenience",
+    "storage": "chilled"
+  },
+  {
+    "slug": "sushi-and-snacking",
+    "title": "Sushi and snacking",
+    "aisle": "Chilled Convenience",
+    "storage": "chilled"
+  },
+  {
+    "slug": "fresh-pasta-sauces-and-pizza",
+    "title": "Fresh pasta, sauces and pizza",
+    "aisle": "Chilled Convenience",
+    "storage": "chilled"
+  },
+  {
+    "slug": "dips-and-deli",
+    "title": "Dips and deli",
+    "aisle": "Chilled Convenience",
+    "storage": "chilled"
+  },
+  {
+    "slug": "chilled-soups-and-sides",
+    "title": "Chilled soups and sides",
+    "aisle": "Chilled Convenience",
+    "storage": "chilled"
+  },
+  {
+    "slug": "chilled-plant-based-and-meat-free",
+    "title": "Chilled plant-based and meat-free",
+    "aisle": "Chilled Convenience",
+    "storage": "chilled"
+  },
+  {
+    "slug": "juice-and-smoothies-chilled",
+    "title": "Juice and smoothies (chilled)",
+    "aisle": "Chilled Convenience",
+    "storage": "chilled"
+  },
+  {
+    "slug": "frozen-veg-and-fruit",
+    "title": "Frozen veg and fruit",
+    "aisle": "Frozen",
+    "storage": "frozen"
+  },
+  {
+    "slug": "chips-and-potato-products",
+    "title": "Chips and potato products",
+    "aisle": "Frozen",
+    "storage": "frozen"
+  },
+  {
+    "slug": "frozen-meat-fish-and-poultry",
+    "title": "Frozen meat, fish and poultry",
+    "aisle": "Frozen",
+    "storage": "frozen"
+  },
+  {
+    "slug": "frozen-ready-meals-and-pizza",
+    "title": "Frozen ready meals and pizza",
+    "aisle": "Frozen",
+    "storage": "frozen"
+  },
+  {
+    "slug": "ice-cream-and-desserts",
+    "title": "Ice cream and desserts",
+    "aisle": "Frozen",
+    "storage": "frozen"
+  },
+  {
+    "slug": "frozen-bakery",
+    "title": "Frozen bakery",
+    "aisle": "Frozen",
+    "storage": "frozen"
+  },
+  {
+    "slug": "pasta-rice-and-noodles",
+    "title": "Pasta, rice and noodles",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "tins-and-jars",
+    "title": "Tins and jars",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "tinned-fish-and-meat",
+    "title": "Tinned fish and meat",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "soup",
+    "title": "Soup",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "sauces-and-condiments",
+    "title": "Sauces and condiments",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "cooking-sauces-and-meal-kits",
+    "title": "Cooking sauces and meal kits",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "herbs-spices-and-seasonings",
+    "title": "Herbs, spices and seasonings",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "oils-and-vinegars",
+    "title": "Oils and vinegars",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "baking",
+    "title": "Baking",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "breakfast-cereals-and-porridge",
+    "title": "Breakfast cereals and porridge",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "spreads-and-sweet-toppings",
+    "title": "Spreads and sweet toppings",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "snacks-and-crisps",
+    "title": "Snacks and crisps",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "biscuits-and-crackers",
+    "title": "Biscuits and crackers",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "confectionery",
+    "title": "Confectionery",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "world-foods",
+    "title": "World foods",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "dried-fruit-nuts-and-seeds",
+    "title": "Dried fruit, nuts and seeds",
+    "aisle": "Food Cupboard",
+    "storage": "ambient"
+  },
+  {
+    "slug": "water",
+    "title": "Water",
+    "aisle": "Drinks",
+    "storage": "ambient"
+  },
+  {
+    "slug": "soft-drinks-and-squash",
+    "title": "Soft drinks and squash",
+    "aisle": "Drinks",
+    "storage": "ambient"
+  },
+  {
+    "slug": "energy-and-sports-drinks",
+    "title": "Energy and sports drinks",
+    "aisle": "Drinks",
+    "storage": "chilled"
+  },
+  {
+    "slug": "juice-ambient",
+    "title": "Juice (ambient)",
+    "aisle": "Drinks",
+    "storage": "ambient"
+  },
+  {
+    "slug": "tea-coffee-and-hot-drinks",
+    "title": "Tea, coffee and hot drinks",
+    "aisle": "Drinks",
+    "storage": "ambient"
+  },
+  {
+    "slug": "beer-wine-and-spirits",
+    "title": "Beer, wine and spirits",
+    "aisle": "Drinks",
+    "storage": "ambient"
+  },
+  {
+    "slug": "haircare",
+    "title": "Haircare",
+    "aisle": "Health And Beauty",
+    "storage": "ambient"
+  },
+  {
+    "slug": "skincare-and-cosmetics",
+    "title": "Skincare and cosmetics",
+    "aisle": "Health And Beauty",
+    "storage": "ambient"
+  },
+  {
+    "slug": "body-wash-soap-and-deodorant",
+    "title": "Body wash, soap and deodorant",
+    "aisle": "Health And Beauty",
+    "storage": "ambient"
+  },
+  {
+    "slug": "oral-care",
+    "title": "Oral care",
+    "aisle": "Health And Beauty",
+    "storage": "ambient"
+  },
+  {
+    "slug": "feminine-and-personal-care",
+    "title": "Feminine and personal care",
+    "aisle": "Health And Beauty",
+    "storage": "ambient"
+  },
+  {
+    "slug": "medicines-and-vitamins",
+    "title": "Medicines and vitamins",
+    "aisle": "Health And Beauty",
+    "storage": "ambient"
+  },
+  {
+    "slug": "laundry",
+    "title": "Laundry",
+    "aisle": "Household",
+    "storage": "ambient"
+  },
+  {
+    "slug": "dishwashing",
+    "title": "Dishwashing",
+    "aisle": "Household",
+    "storage": "ambient"
+  },
+  {
+    "slug": "cleaning",
+    "title": "Cleaning",
+    "aisle": "Household",
+    "storage": "ambient"
+  },
+  {
+    "slug": "paper-goods",
+    "title": "Paper goods",
+    "aisle": "Household",
+    "storage": "ambient"
+  },
+  {
+    "slug": "kitchen-consumables",
+    "title": "Kitchen consumables",
+    "aisle": "Household",
+    "storage": "ambient"
+  },
+  {
+    "slug": "air-care-batteries-and-bulbs",
+    "title": "Air care, batteries and bulbs",
+    "aisle": "Household",
+    "storage": "ambient"
+  },
+  {
+    "slug": "nappies-and-wipes",
+    "title": "Nappies and wipes",
+    "aisle": "Baby And Toddler",
+    "storage": "ambient"
+  },
+  {
+    "slug": "baby-food-and-formula",
+    "title": "Baby food and formula",
+    "aisle": "Baby And Toddler",
+    "storage": "ambient"
+  },
+  {
+    "slug": "pet-food",
+    "title": "Pet food",
+    "aisle": "Pet",
+    "storage": "ambient"
+  },
+  {
+    "slug": "pet-care",
+    "title": "Pet care",
+    "aisle": "Pet",
+    "storage": "ambient"
+  },
+  {
+    "slug": "tobacco-and-vaping",
+    "title": "Tobacco and vaping",
+    "aisle": "Other (Behind Counter / Front Of Store)",
+    "storage": "ambient"
+  },
+  {
+    "slug": "seasonal-and-general",
+    "title": "Seasonal and general",
+    "aisle": "Other (Behind Counter / Front Of Store)",
+    "storage": "ambient"
+  }
+]

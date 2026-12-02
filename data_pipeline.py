@@ -2,14 +2,14 @@
 ESG Console data pipeline.
 
 Reads the raw CSVs in data/raw/ and writes a single structured
-data/processed/esg_console_data.json for a frontend to consume —
+data/processed/esg_console_data.json for a frontend to consume;
 same pattern as the Frozen Dessert Market Console's data_pipeline.py.
 
 This machine's sandbox has no outbound network access (confirmed:
 curl and Python's urllib both time out here), so this pipeline reads
 local files only. Live re-pulls from EUR-Lex / data.gov.uk / Trase
 are documented as runnable commands in docs/data_sources.md and
-refresh_live_sources.sh — run those yourself outside this session,
+refresh_live_sources.sh; run those yourself outside this session,
 drop the results into data/raw/, then re-run this pipeline.
 """
 
@@ -52,7 +52,7 @@ def load_regulatory_calendar():
 
     for row in rows:
         row["days_until_key_date"] = days_until(row.get("key_date"))
-        # Join the political forecast onto each calendar row by regulation_id —
+        # Join the political forecast onto each calendar row by regulation_id;
         # the mechanics this whole layer exists to prove out. A row with no
         # matching forecast entry (shouldn't happen if both CSVs stay in sync,
         # but the pipeline must not crash if one drifts) gets an explicit
@@ -93,6 +93,39 @@ def load_retailer_risk_assessment():
     return rows
 
 
+def load_product_categories():
+    path = RAW_DIR / "product_categories.json"
+    if not path.exists():
+        return []
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def load_product_commodity_exposure():
+    rows = load_csv("product_commodity_exposure.csv")
+    for row in rows:
+        row["regulation_ids"] = [r for r in row.get("regulation_id", "").split(",") if r]
+    return rows
+
+
+def load_product_exposure():
+    """Join product_categories.json (73 grocery categories, title/aisle/storage)
+    with product_commodity_exposure.csv (editorial category->commodity matches)
+    by slug. Most categories get no match; that's an honest "no commodity
+    driver currently tracked", not a gap to paper over. Powers the Exposure
+    Calculator's Product mode; does not touch the Life Cycle Manifest's own
+    lazy-loaded fragments (those stay fetched client-side, unchanged)."""
+    categories = load_product_categories()
+    exposure_by_slug = {}
+    for row in load_product_commodity_exposure():
+        exposure_by_slug.setdefault(row["category_slug"], []).append(row)
+
+    for cat in categories:
+        cat["commodity_matches"] = exposure_by_slug.get(cat["slug"], [])
+
+    return categories
+
+
 def summarize(regulations):
     by_jurisdiction = {}
     by_status = {}
@@ -117,6 +150,7 @@ def generate_data():
     retailer_risk = load_retailer_risk_assessment()
     political_landscape = load_political_landscape()
     legislative_forecast = load_legislative_forecast()
+    product_exposure = load_product_exposure()
 
     return {
         "last_updated": datetime.now().isoformat(timespec="seconds"),
@@ -126,6 +160,7 @@ def generate_data():
         "retailer_risk_assessment": retailer_risk,
         "political_landscape": political_landscape,
         "legislative_forecast": legislative_forecast,
+        "product_exposure": product_exposure,
         "summary": summarize(regulations),
     }
 
@@ -146,6 +181,9 @@ def main():
     unresearched = sum(1 for f in data['legislative_forecast'] if f['confidence'] == 'gap')
     print(f"  {len(data['legislative_forecast'])} legislative forecast rows "
           f"({unresearched} flagged as not-yet-researched)")
+    matched = sum(1 for c in data['product_exposure'] if c['commodity_matches'])
+    print(f"  {len(data['product_exposure'])} product categories "
+          f"({matched} with a tracked commodity match)")
 
 
 if __name__ == "__main__":

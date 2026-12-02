@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exposure Calculator; ESG Meets CPG</title>
+<meta name="description" content="Select a grocery category or describe a company; get a regulatory exposure band, grounded in the data already sourced across this console.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <h1>ESG Meets CPG</h1>
+    <p class="tagline">A regulatory intelligence console for consumer packaged goods; what's changing, what it costs, and exactly when it lands, across the EU, UK and US.</p>
+    <div id="summary-strip" class="summary-strip">Loading…</div>
+  </div>
+</header>
+
+<nav class="tab-nav" aria-label="Console sections">
+  <div class="wrap tab-row">
+    <a class="tab-link" href="index.html">About</a>
+    <a class="tab-link" href="lifecycle.html">Life Cycle Manifest</a>
+    <a class="tab-link" href="calculator.html" aria-current="page">Exposure Calculator</a>
+    <a class="tab-link" href="calendar.html">Compliance Calendar</a>
+    <a class="tab-link" href="ingredients.html">Ingredient Exposure</a>
+    <a class="tab-link" href="packaging.html">Packaging Sources</a>
+    <a class="tab-link" href="risk.html">Retailer Risk</a>
+    <a class="tab-link" href="forecast.html">Legislative Forecast</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="error-banner" class="error-banner hidden"></section>
+
+  <section class="panel">
+    <h2>Exposure Calculator</h2>
+    <p class="panel-sub">Two tools, same underlying data as the rest of this console: select a grocery category for its regulatory and life-cycle profile, or describe a company for a banded exposure rating. Neither invents a score; both apply logic already documented in <code>docs/exposure_calculator_methodology.md</code> to data already sourced elsewhere in this console.</p>
+
+    <div class="calc-mode-row" role="tablist" aria-label="Calculator mode">
+      <button type="button" class="calc-mode-btn active" id="mode-product" role="tab" aria-selected="true">Product</button>
+      <button type="button" class="calc-mode-btn" id="mode-company" role="tab" aria-selected="false">Company</button>
+    </div>
+
+    <!-- ---------- PRODUCT MODE ---------- -->
+    <div id="product-calc" class="calc-panel">
+      <label class="calc-label" for="product-select">Select a grocery category</label>
+      <select id="product-select" class="calc-select">
+        <option value="">Choose a category&hellip;</option>
+      </select>
+      <div id="product-result" class="calc-result" hidden></div>
+    </div>
+
+    <!-- ---------- COMPANY MODE ---------- -->
+    <div id="company-calc" class="calc-panel" hidden>
+      <form id="company-form">
+        <div class="calc-field">
+          <label class="calc-label" for="co-name">Company name <span class="calc-optional">(optional, for the output card only)</span></label>
+          <input type="text" id="co-name" class="calc-input" placeholder="e.g. a mid-size UK grocer">
+        </div>
+
+        <div class="calc-field">
+          <label class="calc-label" for="co-role">Role</label>
+          <select id="co-role" class="calc-select">
+            <option value="brand_owner">Brand owner / manufacturer</option>
+            <option value="retailer">Retail seller</option>
+            <option value="both">Both (vertically integrated)</option>
+          </select>
+        </div>
+
+        <div class="calc-field">
+          <label class="calc-label" for="co-ownership">Ownership type <span class="calc-optional">(context only, not scored; see Retailer Risk)</span></label>
+          <select id="co-ownership" class="calc-select">
+            <option value="public">Public (listed)</option>
+            <option value="private">Private, multinational</option>
+            <option value="pe">Private equity-owned</option>
+            <option value="coop">Cooperative / employee-owned</option>
+          </select>
+        </div>
+
+        <fieldset class="calc-field">
+          <legend class="calc-label">Jurisdiction footprint <span class="calc-optional">(check all that apply)</span></legend>
+          <div class="calc-check-row">
+            <label><input type="checkbox" name="jurisdiction" value="EU" checked> EU</label>
+            <label><input type="checkbox" name="jurisdiction" value="UK" checked> UK</label>
+            <label><input type="checkbox" name="jurisdiction" value="US-Federal"> US (Federal)</label>
+            <label><input type="checkbox" name="jurisdiction" value="US-California"> US (California)</label>
+          </div>
+        </fieldset>
+
+        <div id="pillar-questions"></div>
+
+        <button type="submit" class="btn-calc">Calculate exposure band</button>
+      </form>
+      <div id="company-result" class="calc-result" hidden></div>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer wrap">
+  <span id="sync-time"></span>
+  <span>Source: <a href="https://github.com/sheersh-star/ESG-meets-CPG" target="_blank" rel="noopener">GitHub</a></span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

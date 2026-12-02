@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-23T07:20:26",
+  "last_updated": "2026-12-02T06:37:47",
   "regulatory_calendar": [
     {
       "regulation_id": "EUDR",
@@ -14,7 +14,7 @@
       "confidence": "real",
       "source": "EUR-Lex",
       "last_verified": "2026-11-23",
-      "days_until_key_date": 37,
+      "days_until_key_date": 28,
       "political_trajectory": "stable",
       "political_lean": "right",
       "political_actors": "EPP (largest group) + Patriots for Europe + ECR ('right-wing alliance', per Business & Human Rights Resource Centre reporting)"
@@ -32,7 +32,7 @@
       "confidence": "real",
       "source": "sidley.com; stblaw.com; morganlewis.com (Nov 2026 Ninth Circuit ruling coverage)",
       "last_verified": "2026-11-23",
-      "days_until_key_date": 39,
+      "days_until_key_date": 30,
       "political_trajectory": "strengthening",
       "political_lean": "left",
       "political_actors": "Sen. Scott Wiener (D-San Francisco), author; Gov. Gavin Newsom (D)"
@@ -50,7 +50,7 @@
       "confidence": "real",
       "source": "DLA Piper, Weil, Covington coverage of Omnibus I",
       "last_verified": "2026-11-23",
-      "days_until_key_date": 116,
+      "days_until_key_date": 107,
       "political_trajectory": "weakening",
       "political_lean": "right",
       "political_actors": "Same EPP + Patriots for Europe + ECR coalition; European Commission (von der Leyen, EPP) proposed the underlying Omnibus I package"
@@ -68,7 +68,7 @@
       "confidence": "estimated",
       "source": "loyensloeff.com; eesc.europa.eu (Nov 2026 Commission withdrawal-list coverage)",
       "last_verified": "2026-11-23",
-      "days_until_key_date": 162,
+      "days_until_key_date": 153,
       "political_trajectory": "rollback",
       "political_lean": "right",
       "political_actors": "EPP (European People's Party); sent a formal letter 18 Jun 2025 explicitly requesting withdrawal"
@@ -86,7 +86,7 @@
       "confidence": "real",
       "source": "EUR-Lex",
       "last_verified": "2026-11-23",
-      "days_until_key_date": 219,
+      "days_until_key_date": 210,
       "political_trajectory": "stable",
       "political_lean": "right",
       "political_actors": "EPP (largest group) + Patriots for Europe + ECR ('right-wing alliance', per Business & Human Rights Resource Centre reporting)"
@@ -104,7 +104,7 @@
       "confidence": "real",
       "source": "briefing_deck",
       "last_verified": "2026-11-23",
-      "days_until_key_date": 404,
+      "days_until_key_date": 395,
       "political_trajectory": "weakening",
       "political_lean": "right",
       "political_actors": "Same EPP + Patriots for Europe + ECR coalition; European Commission (von der Leyen, EPP) proposed the underlying Omnibus I package"
@@ -122,7 +122,7 @@
       "confidence": "real",
       "source": "briefing_deck",
       "last_verified": "2026-11-23",
-      "days_until_key_date": 611,
+      "days_until_key_date": 602,
       "political_trajectory": "weakening",
       "political_lean": "right",
       "political_actors": "Same Omnibus I coalition and process as CSRD (single combined package)"
@@ -140,7 +140,7 @@
       "confidence": "real",
       "source": "briefing_deck",
       "last_verified": "2026-11-23",
-      "days_until_key_date": 976,
+      "days_until_key_date": 967,
       "political_trajectory": "weakening",
       "political_lean": "right",
       "political_actors": "Same Omnibus I coalition and process as CSRD (single combined package)"
@@ -158,7 +158,7 @@
       "confidence": "real",
       "source": "briefing_deck",
       "last_verified": "2026-11-23",
-      "days_until_key_date": 1135,
+      "days_until_key_date": 1126,
       "political_trajectory": "stable",
       "political_lean": "broad_cross_party",
       "political_actors": "European Parliament (426 in favour, 125 against, 74 abstentions, adopted Nov 2024); Council final adoption Dec 2024"
@@ -176,7 +176,7 @@
       "confidence": "real",
       "source": "briefing_deck; corroborated by cooley.com, morganlewis.com, sidley.com (Oct-Nov 2026 CARB/OAL and Ninth Circuit coverage)",
       "last_verified": "2026-11-23",
-      "days_until_key_date": -13,
+      "days_until_key_date": -22,
       "political_trajectory": "strengthening",
       "political_lean": "left",
       "political_actors": "Sen. Scott Wiener (D-San Francisco), author; Gov. Gavin Newsom (D)"
@@ -194,7 +194,7 @@
       "confidence": "real",
       "source": "sidley.com; stblaw.com; morganlewis.com; skadden.com (Nov 2026 Ninth Circuit ruling coverage)",
       "last_verified": "2026-11-23",
-      "days_until_key_date": -14,
+      "days_until_key_date": -23,
       "political_trajectory": "strengthening",
       "political_lean": "left",
       "political_actors": "Sen. Henry Stern, Sen. Lena Gonzalez (D); same Climate Accountability Package as SB253"
@@ -212,7 +212,7 @@
       "confidence": "real",
       "source": "briefing_deck",
       "last_verified": "2026-11-23",
-      "days_until_key_date": -53,
+      "days_until_key_date": -62,
       "political_trajectory": "stable_mixed",
       "political_lean": "left_of_center",
       "political_actors": "Defra Secretary Dame Angela Eagle (Labour, appointed 20 Jul 2026 under PM Burnham)"
@@ -230,7 +230,7 @@
       "confidence": "real",
       "source": "briefing_deck",
       "last_verified": "2026-11-23",
-      "days_until_key_date": -57,
+      "days_until_key_date": -66,
       "political_trajectory": "stable_mixed",
       "political_lean": "mixed",
       "political_actors": "European Commission (infringement enforcement); 20 lagging member states including Belgium, Spain, France, Luxembourg, Netherlands, Portugal"
@@ -248,7 +248,7 @@
       "confidence": "real",
       "source": "briefing_deck",
       "last_verified": "2026-11-23",
-      "days_until_key_date": -103,
+      "days_until_key_date": -112,
       "political_trajectory": "stable",
       "political_lean": "broad_cross_party",
       "political_actors": "European Parliament (426 in favour, 125 against, 74 abstentions, adopted Nov 2024); Council final adoption Dec 2024"
@@ -266,7 +266,7 @@
       "confidence": "real",
       "source": "briefing_deck",
       "last_verified": "2026-11-23",
-      "days_until_key_date": -173,
+      "days_until_key_date": -182,
       "political_trajectory": "rollback",
       "political_lean": "right",
       "political_actors": "Chair Paul Atkins (Trump-appointed)"
@@ -284,7 +284,7 @@
       "confidence": "real",
       "source": "briefing_deck",
       "last_verified": "2026-11-23",
-      "days_until_key_date": -236,
+      "days_until_key_date": -245,
       "political_trajectory": "stable",
       "political_lean": "left_of_center",
       "political_actors": "HM Treasury (no named political controversy identified)"
@@ -302,7 +302,7 @@
       "confidence": "real",
       "source": "briefing_deck; corroborated by DLA Piper, Weil, Covington, PwC, Lexology",
       "last_verified": "2026-11-23",
-      "days_until_key_date": -250,
+      "days_until_key_date": -259,
       "political_trajectory": "weakening",
       "political_lean": "right",
       "political_actors": "Same EPP + Patriots for Europe + ECR coalition; European Commission (von der Leyen, EPP) proposed the underlying Omnibus I package"
@@ -320,7 +320,7 @@
       "confidence": "real",
       "source": "briefing_deck",
       "last_verified": "2026-09-09",
-      "days_until_key_date": -521,
+      "days_until_key_date": -530,
       "political_trajectory": "rollback",
       "political_lean": "right",
       "political_actors": "EPP (European People's Party); sent a formal letter 18 Jun 2025 explicitly requesting withdrawal"
@@ -338,7 +338,7 @@
       "confidence": "real",
       "source": "briefing_deck",
       "last_verified": "2026-11-23",
-      "days_until_key_date": -601,
+      "days_until_key_date": -610,
       "political_trajectory": "stable_mixed",
       "political_lean": "left_of_center",
       "political_actors": "Defra Secretary Dame Angela Eagle (Labour, appointed 20 Jul 2026 under PM Burnham)"
@@ -356,7 +356,7 @@
       "confidence": "real",
       "source": "briefing_deck",
       "last_verified": "2026-11-23",
-      "days_until_key_date": -1453,
+      "days_until_key_date": -1462,
       "political_trajectory": "stable_mixed",
       "political_lean": "right",
       "political_actors": "Chair Andrew Ferguson (Trump-appointed); FTC rulemaking staff (revision pending since Dec 2022)"
@@ -438,14 +438,14 @@
   ],
   "packaging_data_sources": [
     {
-      "dataset_name": "UK National Packaging Waste Database (NPWD) \u2014 Recovery and Recycling Packaging Summary",
+      "dataset_name": "UK National Packaging Waste Database (NPWD); Recovery and Recycling Packaging Summary",
       "jurisdiction": "UK",
       "provider": "Environment Agency / data.gov.uk",
       "access_url": "https://npwd.environment-agency.gov.uk/Public/PublicSummaryData.aspx",
-      "format": "Web portal (download format not yet confirmed \u2014 needs direct check)",
+      "format": "Web portal (download format not yet confirmed; needs direct check)",
       "coverage": "2006-01-01 to 2024-12-31 quarterly",
       "confidence": "real",
-      "notes": "Voluntary operator returns to NPWD, by quarter. Fills part of the packaging-recycled-content gap flagged in docs/data_sources.md \u2014 covers recovery/recycling volumes, not confirmed yet whether it breaks out recycled-content % by packaging format.",
+      "notes": "Voluntary operator returns to NPWD, by quarter. Fills part of the packaging-recycled-content gap flagged in docs/data_sources.md; covers recovery/recycling volumes, not confirmed yet whether it breaks out recycled-content % by packaging format.",
       "last_verified": "2026-09-14"
     },
     {
@@ -456,7 +456,7 @@
       "format": "Open Government Licence dataset",
       "coverage": "current",
       "confidence": "real",
-      "notes": "Registered producer data across the 4 UK packaging compliance agencies \u2014 useful for company-level packaging obligation lookups.",
+      "notes": "Registered producer data across the 4 UK packaging compliance agencies; useful for company-level packaging obligation lookups.",
       "last_verified": "2026-09-14"
     },
     {
@@ -467,7 +467,7 @@
       "format": "Report/PDF",
       "coverage": "2025",
       "confidence": "real",
-      "notes": "Plastic packaging material flow estimates. Report form, not a raw dataset \u2014 would need manual extraction.",
+      "notes": "Plastic packaging material flow estimates. Report form, not a raw dataset; would need manual extraction.",
       "last_verified": "2026-09-14"
     },
     {
@@ -507,7 +507,7 @@
       "risk_band": "lower",
       "primary_exposure_pillars": "Climate & Emissions Disclosure; Packaging & Waste",
       "key_evidence": "First UK retailer with externally validated net-zero targets; disclosed 40% Scope 1-2 cut vs 2020/21 baseline (2025); Polytag UV-tag packaging traceability on milk; specific dated packaging/circularity targets (70% circular design by 2030)",
-      "short_term_action": "Maintain the third-party validation cadence \u2014 nothing urgent here.",
+      "short_term_action": "Maintain the third-party validation cadence; nothing urgent here.",
       "long_term_action": "Extend Polytag-style packaging traceability across the full own-label range ahead of pEPR's reporting requirements becoming mandatory in detail.",
       "confidence": "real",
       "source": "johnlewispartnership.co.uk ES Report 2024/25; sustainability-news.net",
@@ -553,7 +553,7 @@
       "primary_exposure_pillars": "Climate & Emissions Disclosure; Deforestation & Sourcing",
       "key_evidence": "4,500 tonnes of packaging removed (2024 report); flexible-plastic traceability via Greenback's eco2Veritas; same private-multinational CSRD-readiness gap as Lidl; ingredient-level EUDR sourcing traceability at company level not yet publicly evidenced",
       "short_term_action": "Same CSRD-readiness disclosure step as Lidl.",
-      "long_term_action": "Build and publish ingredient-level EUDR sourcing traceability for own-brand cocoa/palm-oil-adjacent lines \u2014 also closes the gap flagged in ingredient_exposure.csv.",
+      "long_term_action": "Build and publish ingredient-level EUDR sourcing traceability for own-brand cocoa/palm-oil-adjacent lines; also closes the gap flagged in ingredient_exposure.csv.",
       "confidence": "real",
       "source": "aldi.co.uk Sustainability Report 2024; esgnews.com",
       "last_verified": "2026-09-14"
@@ -566,7 +566,7 @@
       "jurisdiction_footprint": "UK",
       "risk_band": "moderate",
       "primary_exposure_pillars": "Packaging & Waste",
-      "key_evidence": "Directly sells/packages goods online (JV with M&S); proactively investing in EPR-compliance tooling (Polytag UV tags, live on milk range + 100+ own-label SKUs); one of very few pure online-only grocers, so it is effectively a first-mover test case for how pEPR enforcement gets applied to online-only retail \u2014 genuine regulatory-ambiguity exposure even with strong compliance intent",
+      "key_evidence": "Directly sells/packages goods online (JV with M&S); proactively investing in EPR-compliance tooling (Polytag UV tags, live on milk range + 100+ own-label SKUs); one of very few pure online-only grocers, so it is effectively a first-mover test case for how pEPR enforcement gets applied to online-only retail; genuine regulatory-ambiguity exposure even with strong compliance intent",
       "short_term_action": "Publish explicit pEPR registration/compliance status rather than leaving it implicit in the sustainability microsite.",
       "long_term_action": "Extend Polytag traceability from milk + ~100 SKUs to the full own-label range, and offer the resulting compliance template as an informal industry reference.",
       "confidence": "real",
@@ -581,9 +581,9 @@
       "jurisdiction_footprint": "UK",
       "risk_band": "moderate",
       "primary_exposure_pillars": "Green Claims Integrity",
-      "key_evidence": "ASA has an active enforcement history in this exact space: Sainsbury's has previously been rebuked by the ASA for misleading Fairtrade tea claims, and was one of two parties (with Tesco) in a set of 'contrasting' ASA rulings on plant-based environmental claims \u2014 real, adjudicated precedent, not just accusation",
+      "key_evidence": "ASA has an active enforcement history in this exact space: Sainsbury's has previously been rebuked by the ASA for misleading Fairtrade tea claims, and was one of two parties (with Tesco) in a set of 'contrasting' ASA rulings on plant-based environmental claims; real, adjudicated precedent, not just accusation",
       "short_term_action": "Legal review of every live environmental/plant-based/Fairtrade claim against the ASA CAP code; retire or re-substantiate anything resembling the challenged claims.",
-      "long_term_action": "Build a centralized claims-substantiation register \u2014 every public sustainability claim mapped to underlying verifiable data \u2014 ahead of the Green Claims Directive/EmpCo regime.",
+      "long_term_action": "Build a centralized claims-substantiation register; every public sustainability claim mapped to underlying verifiable data; ahead of the Green Claims Directive/EmpCo regime.",
       "confidence": "real",
       "source": "thedrum.com; lexology.com ASA contrasting rulings; asa.org.uk",
       "last_verified": "2026-09-14"
@@ -598,7 +598,7 @@
       "primary_exposure_pillars": "Green Claims Integrity; Climate & Emissions Disclosure",
       "key_evidence": "UK's largest grocer with the widest multi-country regulatory surface of the UK-focused set; publicly accused (media, not yet a formal finding in the sources found) of greenwashing over 'biodegradable' teabag claims; also a party to the same ASA plant-based-claims dispute as Sainsbury's",
       "short_term_action": "Same claims-substantiation audit as Sainsbury's, specifically revisiting product-level 'biodegradable'/compostability claims.",
-      "long_term_action": "Build one unified multi-jurisdiction compliance calendar per country of operation \u2014 a UK-only view understates Tesco's real exposure.",
+      "long_term_action": "Build one unified multi-jurisdiction compliance calendar per country of operation; a UK-only view understates Tesco's real exposure.",
       "confidence": "real",
       "source": "nbs-factory.com; lexology.com ASA contrasting rulings",
       "last_verified": "2026-09-14"
@@ -627,7 +627,7 @@
       "risk_band": "elevated",
       "primary_exposure_pillars": "Climate & Emissions Disclosure; Supply-Chain Human Rights",
       "key_evidence": "Owned 67.5% TDR Capital / 22.5% Mohsin Issa / 10% Walmart since 2024; leveraged buyout structure with less mandatory public-disclosure cadence than listed peers (Tesco/Sainsbury's/M&S); no LSE-driven ESG reporting obligation",
-      "short_term_action": "Voluntarily adopt CSRD-equivalent reporting now \u2014 large private undertakings of Asda's size are likely to be pulled into equivalent regimes regardless.",
+      "short_term_action": "Voluntarily adopt CSRD-equivalent reporting now; large private undertakings of Asda's size are likely to be pulled into equivalent regimes regardless.",
       "long_term_action": "Ring-fence a compliance-investment budget that survives debt-servicing pressure, so packaging/EPR/ESG programs aren't the first cut in a downturn.",
       "confidence": "real",
       "source": "corporate.asda.com; tdrcapital.com; retail-week.com",
@@ -642,7 +642,7 @@
       "risk_band": "elevated",
       "primary_exposure_pillars": "Climate & Emissions Disclosure; Governance",
       "key_evidence": "CD&R-owned since 2021 (delisted after 54 years on LSE); \u00a36.6bn acquisition debt; sold fuel forecourts (up to \u00a32.5bn) and 7 warehouses (sale-leaseback) post-acquisition, drawing explicit political criticism over asset stripping; CD&R has a public net-zero-British-farms-by-2030 pledge with a hard, checkable deadline and not yet independently verified progress",
-      "short_term_action": "Publish an independently audited progress update against the 2030 net-zero-farms pledge specifically \u2014 it's dated and public, so silence reads as a red flag by itself.",
+      "short_term_action": "Publish an independently audited progress update against the 2030 net-zero-farms pledge specifically; it's dated and public, so silence reads as a red flag by itself.",
       "long_term_action": "Build a governance safeguard (e.g. a ring-fenced ESG capital commitment) that survives a change of ownership.",
       "confidence": "real",
       "source": "thegrocer.co.uk; forbes.com; bsic.it",
@@ -656,22 +656,22 @@
       "jurisdiction_footprint": "UK",
       "risk_band": "elevated",
       "primary_exposure_pillars": "Green Claims Integrity; Deforestation & Sourcing",
-      "key_evidence": "Made a high-profile, absolute 2018 pledge to ban palm oil from own-label products (the Greenpeace 'Rang-tan' campaign) \u2014 the pledge was later partially reversed; a reversed absolute environmental pledge is precisely the pattern the EU Green Claims Directive/EmpCo and equivalent UK rules are designed to catch",
-      "short_term_action": "Publicly clarify the current, actual state of the palm-oil policy \u2014 ambiguity about a walked-back pledge is itself the exposure.",
-      "long_term_action": "Replace the absolute 'ban' framing with a verifiable RSPO-segregated-sourcing commitment (the M&S model) \u2014 smaller claim, fully defensible.",
+      "key_evidence": "Made a high-profile, absolute 2018 pledge to ban palm oil from own-label products (the Greenpeace 'Rang-tan' campaign); the pledge was later partially reversed; a reversed absolute environmental pledge is precisely the pattern the EU Green Claims Directive/EmpCo and equivalent UK rules are designed to catch",
+      "short_term_action": "Publicly clarify the current, actual state of the palm-oil policy; ambiguity about a walked-back pledge is itself the exposure.",
+      "long_term_action": "Replace the absolute 'ban' framing with a verifiable RSPO-segregated-sourcing commitment (the M&S model); smaller claim, fully defensible.",
       "confidence": "real",
       "source": "campaignlive.co.uk; malaymail.com MPOB reversal report",
       "last_verified": "2026-09-14"
     },
     {
       "rank": "13",
-      "entity": "Getir (quick-commerce archetype \u2014 currently inactive in UK)",
+      "entity": "Getir (quick-commerce archetype; currently inactive in UK)",
       "role": "marketplace_platform",
       "ownership_type": "private_multinational",
       "jurisdiction_footprint": "Formerly UK/Germany/Netherlands (exited Apr 2024); currently Turkey-focused",
       "risk_band": "elevated",
       "primary_exposure_pillars": "Supply-Chain Human Rights; Packaging & Waste",
-      "key_evidence": "Exited UK, Germany, Netherlands and the US on 29 Apr 2024 (~1,500 UK jobs affected) after unit-economics collapse \u2014 not itself an ESG enforcement action, but the dark-store/gig-rider quick-commerce model structurally combines higher packaging-per-basket than consolidated grocery baskets with rider-classification exposure; included as the model archetype since a re-entrant would carry the same structural risk",
+      "key_evidence": "Exited UK, Germany, Netherlands and the US on 29 Apr 2024 (~1,500 UK jobs affected) after unit-economics collapse; not itself an ESG enforcement action, but the dark-store/gig-rider quick-commerce model structurally combines higher packaging-per-basket than consolidated grocery baskets with rider-classification exposure; included as the model archetype since a re-entrant would carry the same structural risk",
       "short_term_action": "Not applicable to current UK operations; any residual pEPR registrations or former-rider claims should be wound down cleanly rather than left dangling.",
       "long_term_action": "If quick-commerce re-enters UK/EU markets: design rider classification and reusable-packaging systems in from day one, ahead of the EU Platform Work Directive.",
       "confidence": "real",
@@ -688,7 +688,7 @@
       "primary_exposure_pillars": "Supply-Chain Human Rights",
       "key_evidence": "Already has a real, settled enforcement outcome: $46.5M settlement (announced Oct 2022) with the San Diego City Attorney over worker misclassification, covering ~308,000 workers; operates in a post-AB5 landscape (upheld by 9th Circuit, Jun 2024) where the marketplace/contractor model itself is the exposed structural assumption, not a peripheral practice",
       "short_term_action": "Complete a state-by-state gig-worker classification audit across every US state of operation, not just California; pre-emptively align contractor terms before the next state files.",
-      "long_term_action": "Get ahead of the EU Platform Work Directive's rebuttable-employee-presumption standard before any EU/UK expansion \u2014 one lost classification case in this model tends to cascade into serial suits.",
+      "long_term_action": "Get ahead of the EU Platform Work Directive's rebuttable-employee-presumption standard before any EU/UK expansion; one lost classification case in this model tends to cascade into serial suits.",
       "confidence": "real",
       "source": "grocerydive.com; bamlawca.com; lexology.com IC misclassification update",
       "last_verified": "2026-09-14"
@@ -724,7 +724,7 @@
       "party_or_coalition": "Republican-majority Commission, Chair Andrew Ferguson (Trump-appointed)",
       "lean": "right",
       "in_power_since": "2025-01-20",
-      "key_stance": "Stated 2026 priorities are children's privacy/location data, healthcare, price transparency and 'vigorous enforcement over rulemaking'; no Green Guides-specific priority found in public statements \u2014 treated as a gap, not a confirmed deprioritization",
+      "key_stance": "Stated 2026 priorities are children's privacy/location data, healthcare, price transparency and 'vigorous enforcement over rulemaking'; no Green Guides-specific priority found in public statements; treated as a gap, not a confirmed deprioritization",
       "source": "ftc.gov; bipc.com; kslaw.com",
       "last_verified": "2026-09-14"
     },
@@ -757,7 +757,7 @@
       "party_or_coalition": "EPP largest group (188/720 seats from the June 2024 election), forming a working alliance with Patriots for Europe and ECR on sustainability-simplification files specifically",
       "lean": "right",
       "in_power_since": "2024-07-16",
-      "key_stance": "This EPP+far-right coalition is not EPP's traditional centrist governing partnership \u2014 it is a file-specific working majority that delivered the Omnibus I vote (382-249-13, Nov 2025) and the second EUDR delay (402-250); left/S&D/Greens voted against both",
+      "key_stance": "This EPP+far-right coalition is not EPP's traditional centrist governing partnership; it is a file-specific working majority that delivered the Omnibus I vote (382-249-13, Nov 2025) and the second EUDR delay (402-250); left/S&D/Greens voted against both",
       "source": "europarl results 2024-2029; esgtoday.com; business-humanrights.org",
       "last_verified": "2026-09-14"
     },
@@ -929,6 +929,610 @@
       "source": "erp-recycling.org",
       "last_verified": "2026-09-14",
       "strategic_recommendation": "Model the recycled-content threshold as a recurring, CPI-indexed cost (now \u00a3228.82/tonne from April 2026), not a one-off tax line. No political reversal is in view."
+    }
+  ],
+  "product_exposure": [
+    {
+      "slug": "fruit",
+      "title": "Fruit",
+      "aisle": "Fresh Produce",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "vegetables",
+      "title": "Vegetables",
+      "aisle": "Fresh Produce",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "potatoes-and-root-veg",
+      "title": "Potatoes and root veg",
+      "aisle": "Fresh Produce",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "salad-and-herbs",
+      "title": "Salad and herbs",
+      "aisle": "Fresh Produce",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "packed-bread-and-rolls",
+      "title": "Packed bread and rolls",
+      "aisle": "Bakery",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "wraps-pittas-and-flatbreads",
+      "title": "Wraps, pittas and flatbreads",
+      "aisle": "Bakery",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "cakes-and-pastries",
+      "title": "Cakes and pastries",
+      "aisle": "Bakery",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "fresh-poultry",
+      "title": "Fresh poultry",
+      "aisle": "Meat, Poultry And Fish",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "beef-lamb-and-pork",
+      "title": "Beef, lamb and pork",
+      "aisle": "Meat, Poultry And Fish",
+      "storage": "chilled",
+      "commodity_matches": [
+        {
+          "category_slug": "beef-lamb-and-pork",
+          "category_title": "Beef, lamb and pork",
+          "commodity": "Cattle & leather",
+          "regulation_id": "EUDR",
+          "match_basis": "Category name names the commodity directly (beef = cattle)",
+          "confidence": "real",
+          "caveat": "EUDR's cattle commodity covers beef specifically; lamb and pork are not themselves EUDR-covered commodities, so this row only confirms exposure for the beef share of this category",
+          "regulation_ids": [
+            "EUDR"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mince-burgers-and-sausages",
+      "title": "Mince, burgers and sausages",
+      "aisle": "Meat, Poultry And Fish",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "bacon-and-cooked-meats",
+      "title": "Bacon and cooked meats",
+      "aisle": "Meat, Poultry And Fish",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "fish-and-seafood",
+      "title": "Fish and seafood",
+      "aisle": "Meat, Poultry And Fish",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "milk",
+      "title": "Milk",
+      "aisle": "Dairy And Eggs",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "eggs",
+      "title": "Eggs",
+      "aisle": "Dairy And Eggs",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "butter-and-spreads",
+      "title": "Butter and spreads",
+      "aisle": "Dairy And Eggs",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "cheese",
+      "title": "Cheese",
+      "aisle": "Dairy And Eggs",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "yogurt-and-desserts",
+      "title": "Yogurt and desserts",
+      "aisle": "Dairy And Eggs",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "cream",
+      "title": "Cream",
+      "aisle": "Dairy And Eggs",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "plant-based-dairy",
+      "title": "Plant-based dairy",
+      "aisle": "Dairy And Eggs",
+      "storage": "chilled",
+      "commodity_matches": [
+        {
+          "category_slug": "plant-based-dairy",
+          "category_title": "Plant-based dairy",
+          "commodity": "Soy (feed & food)",
+          "regulation_id": "EUDR",
+          "match_basis": "Editorial judgment: soy is a commonly used base protein for plant-based dairy, alongside oat, pea and almond",
+          "confidence": "estimated",
+          "caveat": "Illustrative category-level match, not a confirmed ingredient audit of any specific retailer's range; not every plant-based dairy product uses soy",
+          "regulation_ids": [
+            "EUDR"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ready-meals",
+      "title": "Ready meals",
+      "aisle": "Chilled Convenience",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "sandwiches-wraps-and-meal-deal",
+      "title": "Sandwiches, wraps and meal deal",
+      "aisle": "Chilled Convenience",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "sushi-and-snacking",
+      "title": "Sushi and snacking",
+      "aisle": "Chilled Convenience",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "fresh-pasta-sauces-and-pizza",
+      "title": "Fresh pasta, sauces and pizza",
+      "aisle": "Chilled Convenience",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "dips-and-deli",
+      "title": "Dips and deli",
+      "aisle": "Chilled Convenience",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "chilled-soups-and-sides",
+      "title": "Chilled soups and sides",
+      "aisle": "Chilled Convenience",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "chilled-plant-based-and-meat-free",
+      "title": "Chilled plant-based and meat-free",
+      "aisle": "Chilled Convenience",
+      "storage": "chilled",
+      "commodity_matches": [
+        {
+          "category_slug": "chilled-plant-based-and-meat-free",
+          "category_title": "Chilled plant-based and meat-free",
+          "commodity": "Soy (feed & food)",
+          "regulation_id": "EUDR",
+          "match_basis": "Editorial judgment: soy/tofu/tempeh is a commonly used base protein for meat-free products",
+          "confidence": "estimated",
+          "caveat": "Illustrative category-level match, not a confirmed ingredient audit of any specific retailer's range; not every meat-free product uses soy",
+          "regulation_ids": [
+            "EUDR"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "juice-and-smoothies-chilled",
+      "title": "Juice and smoothies (chilled)",
+      "aisle": "Chilled Convenience",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "frozen-veg-and-fruit",
+      "title": "Frozen veg and fruit",
+      "aisle": "Frozen",
+      "storage": "frozen",
+      "commodity_matches": []
+    },
+    {
+      "slug": "chips-and-potato-products",
+      "title": "Chips and potato products",
+      "aisle": "Frozen",
+      "storage": "frozen",
+      "commodity_matches": []
+    },
+    {
+      "slug": "frozen-meat-fish-and-poultry",
+      "title": "Frozen meat, fish and poultry",
+      "aisle": "Frozen",
+      "storage": "frozen",
+      "commodity_matches": []
+    },
+    {
+      "slug": "frozen-ready-meals-and-pizza",
+      "title": "Frozen ready meals and pizza",
+      "aisle": "Frozen",
+      "storage": "frozen",
+      "commodity_matches": []
+    },
+    {
+      "slug": "ice-cream-and-desserts",
+      "title": "Ice cream and desserts",
+      "aisle": "Frozen",
+      "storage": "frozen",
+      "commodity_matches": []
+    },
+    {
+      "slug": "frozen-bakery",
+      "title": "Frozen bakery",
+      "aisle": "Frozen",
+      "storage": "frozen",
+      "commodity_matches": []
+    },
+    {
+      "slug": "pasta-rice-and-noodles",
+      "title": "Pasta, rice and noodles",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "tins-and-jars",
+      "title": "Tins and jars",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "tinned-fish-and-meat",
+      "title": "Tinned fish and meat",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "soup",
+      "title": "Soup",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "sauces-and-condiments",
+      "title": "Sauces and condiments",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "cooking-sauces-and-meal-kits",
+      "title": "Cooking sauces and meal kits",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "herbs-spices-and-seasonings",
+      "title": "Herbs, spices and seasonings",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "oils-and-vinegars",
+      "title": "Oils and vinegars",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "baking",
+      "title": "Baking",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "breakfast-cereals-and-porridge",
+      "title": "Breakfast cereals and porridge",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "spreads-and-sweet-toppings",
+      "title": "Spreads and sweet toppings",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "snacks-and-crisps",
+      "title": "Snacks and crisps",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "biscuits-and-crackers",
+      "title": "Biscuits and crackers",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "confectionery",
+      "title": "Confectionery",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "world-foods",
+      "title": "World foods",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "dried-fruit-nuts-and-seeds",
+      "title": "Dried fruit, nuts and seeds",
+      "aisle": "Food Cupboard",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "water",
+      "title": "Water",
+      "aisle": "Drinks",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "soft-drinks-and-squash",
+      "title": "Soft drinks and squash",
+      "aisle": "Drinks",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "energy-and-sports-drinks",
+      "title": "Energy and sports drinks",
+      "aisle": "Drinks",
+      "storage": "chilled",
+      "commodity_matches": []
+    },
+    {
+      "slug": "juice-ambient",
+      "title": "Juice (ambient)",
+      "aisle": "Drinks",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "tea-coffee-and-hot-drinks",
+      "title": "Tea, coffee and hot drinks",
+      "aisle": "Drinks",
+      "storage": "ambient",
+      "commodity_matches": [
+        {
+          "category_slug": "tea-coffee-and-hot-drinks",
+          "category_title": "Tea, coffee and hot drinks",
+          "commodity": "Coffee",
+          "regulation_id": "EUDR",
+          "match_basis": "Category name names the commodity directly",
+          "confidence": "real",
+          "caveat": "Covers the coffee share of this category only; tea is not an EUDR-covered commodity and is not separately tracked here",
+          "regulation_ids": [
+            "EUDR"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "beer-wine-and-spirits",
+      "title": "Beer, wine and spirits",
+      "aisle": "Drinks",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "haircare",
+      "title": "Haircare",
+      "aisle": "Health And Beauty",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "skincare-and-cosmetics",
+      "title": "Skincare and cosmetics",
+      "aisle": "Health And Beauty",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "body-wash-soap-and-deodorant",
+      "title": "Body wash, soap and deodorant",
+      "aisle": "Health And Beauty",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "oral-care",
+      "title": "Oral care",
+      "aisle": "Health And Beauty",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "feminine-and-personal-care",
+      "title": "Feminine and personal care",
+      "aisle": "Health And Beauty",
+      "storage": "ambient",
+      "commodity_matches": [
+        {
+          "category_slug": "feminine-and-personal-care",
+          "category_title": "Feminine and personal care",
+          "commodity": "Cotton (textiles/wipes)",
+          "regulation_id": "",
+          "match_basis": "ingredient_exposure.csv's own scope note for this commodity row names \\(textiles/wipes)\\\" directly",
+          "confidence": " and cotton is a defining material in pads/tampons/cotton wool\"",
+          "caveat": "estimated",
+          "null": [
+            "Not every product in this category is cotton-based; illustrative category-level match only"
+          ],
+          "regulation_ids": []
+        }
+      ]
+    },
+    {
+      "slug": "medicines-and-vitamins",
+      "title": "Medicines and vitamins",
+      "aisle": "Health And Beauty",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "laundry",
+      "title": "Laundry",
+      "aisle": "Household",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "dishwashing",
+      "title": "Dishwashing",
+      "aisle": "Household",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "cleaning",
+      "title": "Cleaning",
+      "aisle": "Household",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "paper-goods",
+      "title": "Paper goods",
+      "aisle": "Household",
+      "storage": "ambient",
+      "commodity_matches": [
+        {
+          "category_slug": "paper-goods",
+          "category_title": "Paper goods",
+          "commodity": "Wood fibre & pulp",
+          "regulation_id": "EUDR,PPWR",
+          "match_basis": "Category name names the commodity's end product directly (paper = wood fibre & pulp)",
+          "confidence": "real",
+          "caveat": "Direct match; no caveat beyond what ingredient_exposure.csv already states for this commodity",
+          "regulation_ids": [
+            "EUDR",
+            "PPWR"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kitchen-consumables",
+      "title": "Kitchen consumables",
+      "aisle": "Household",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "air-care-batteries-and-bulbs",
+      "title": "Air care, batteries and bulbs",
+      "aisle": "Household",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "nappies-and-wipes",
+      "title": "Nappies and wipes",
+      "aisle": "Baby And Toddler",
+      "storage": "ambient",
+      "commodity_matches": [
+        {
+          "category_slug": "nappies-and-wipes",
+          "category_title": "Nappies and wipes",
+          "commodity": "Cotton (textiles/wipes)",
+          "regulation_id": "",
+          "match_basis": "ingredient_exposure.csv's own scope note for this commodity row names \\(textiles/wipes)\\\" directly\"",
+          "confidence": "estimated",
+          "caveat": "Cotton is one possible wipe material among several (viscose, polyester, wood pulp also common); not confirmed for any specific retailer's range",
+          "regulation_ids": []
+        }
+      ]
+    },
+    {
+      "slug": "baby-food-and-formula",
+      "title": "Baby food and formula",
+      "aisle": "Baby And Toddler",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "pet-food",
+      "title": "Pet food",
+      "aisle": "Pet",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "pet-care",
+      "title": "Pet care",
+      "aisle": "Pet",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "tobacco-and-vaping",
+      "title": "Tobacco and vaping",
+      "aisle": "Other (Behind Counter / Front Of Store)",
+      "storage": "ambient",
+      "commodity_matches": []
+    },
+    {
+      "slug": "seasonal-and-general",
+      "title": "Seasonal and general",
+      "aisle": "Other (Behind Counter / Front Of Store)",
+      "storage": "ambient",
+      "commodity_matches": []
     }
   ],
   "summary": {

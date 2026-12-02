@@ -231,6 +231,68 @@ footer.site-footer { border-top: 1px solid var(--line); padding: 24px 0 48px; fo
 .lc-caveat b { color: var(--ink); }
 .lc-loading { font-family: var(--font-mono); font-size: 12px; color: var(--muted-2); padding: 20px 0; margin: 0; }
 
+/* ---------- Exposure Calculator ---------- */
+.calc-mode-row { display: flex; gap: 8px; margin: 4px 0 24px; border-bottom: 1px solid var(--line); }
+.calc-mode-btn {
+  font-family: var(--font-body); font-size: 0.95rem; font-weight: 600; color: var(--muted);
+  background: none; border: none; border-bottom: 2px solid transparent; padding: 10px 4px 12px; cursor: pointer;
+}
+.calc-mode-btn:hover { color: var(--ink); }
+.calc-mode-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+.calc-panel { max-width: 640px; }
+.calc-label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 6px; }
+.calc-optional { font-weight: 400; color: var(--muted-2); font-size: 0.85em; }
+.calc-field { margin-bottom: 20px; }
+.calc-select, .calc-input {
+  width: 100%; font-family: var(--font-body); font-size: 0.95rem; color: var(--ink);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 9px 12px;
+  box-sizing: border-box;
+}
+.calc-select:focus, .calc-input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.calc-pillar-q { font-size: 0.88rem; color: var(--muted); margin: 0 0 10px; }
+.calc-check-row { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.9rem; }
+.calc-check-row label { display: flex; align-items: center; gap: 6px; cursor: pointer; font-weight: 400; }
+fieldset.calc-field { border: none; padding: 0; margin: 0 0 20px; }
+fieldset.calc-field legend.calc-label { padding: 0; }
+
+.btn-calc {
+  font-family: var(--font-body); font-size: 0.95rem; font-weight: 600; color: #fff;
+  background: var(--accent); border: none; border-radius: 6px; padding: 11px 22px; cursor: pointer;
+}
+.btn-calc:hover { background: color-mix(in srgb, var(--accent) 85%, black); }
+
+.calc-result { margin-top: 24px; }
+.calc-card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 20px 22px; }
+.calc-card-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+.calc-card-head h3 { margin: 0; font-family: var(--font-display); font-size: 1.15rem; flex: 1 1 auto; min-width: 0; }
+.calc-card-row { font-size: 0.9rem; margin-bottom: 10px; line-height: 1.5; }
+.calc-card-label { display: block; font-family: var(--font-mono); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted-2); margin-bottom: 2px; }
+.calc-signoff { color: var(--muted-2); font-size: 0.85em; }
+.calc-card-link { margin: 16px 0 0; font-size: 0.9rem; }
+.calc-card-note { font-size: 0.85rem; color: var(--muted); margin: 0 0 16px; }
+.calc-disclaimer { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
+.calc-no-match { font-size: 0.88rem; color: var(--muted); margin: 0; }
+
+.calc-commodity-block { margin-top: 16px; }
+.calc-match { background: var(--surface-2); border-radius: 6px; padding: 12px 14px; margin-top: 8px; }
+.calc-match-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.calc-match-commodity { font-weight: 600; font-size: 0.9rem; }
+.calc-match-basis { font-size: 0.85rem; color: var(--muted); margin-top: 4px; }
+.calc-match-caveat { font-size: 0.82rem; color: var(--muted-2); margin-top: 6px; font-style: italic; }
+
+.calc-pillar-row {
+  display: flex; justify-content: space-between; align-items: flex-start; gap: 14px;
+  padding: 14px 0; border-top: 1px solid var(--line);
+}
+.calc-pillar-main { min-width: 0; flex: 1 1 auto; }
+.calc-pillar-name { font-weight: 600; font-size: 0.92rem; }
+.calc-pillar-name .tag { font-size: 9px; padding: 1px 7px; margin-left: 6px; vertical-align: 1px; }
+.calc-pillar-regs { font-family: var(--font-mono); font-size: 10.5px; color: var(--muted-2); margin-top: 3px; }
+.calc-pillar-meta { text-align: right; flex: 0 0 auto; }
+.calc-confidence { font-family: var(--font-mono); font-size: 10px; color: var(--muted-2); margin-top: 5px; }
+.badge.na { color: var(--muted-2); border-color: var(--line); }
+
 /* ---------- phone layout ---------- */
 /* Everything above is flex/grid-based and already reflows; this tightens
    spacing for a phone's narrower viewport and fixes the one real overflow
@@ -258,4 +320,8 @@ footer.site-footer { border-top: 1px solid var(--line); padding: 24px 0 48px; fo
   .lc-detail-title { font-size: 1rem; }
 
   .badge, .risk-action-label { font-size: 10.5px; }
+
+  .calc-card-head { flex-direction: column; align-items: flex-start; }
+  .calc-pillar-row { flex-direction: column; }
+  .calc-pillar-meta { text-align: left; }
 }
