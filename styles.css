@@ -256,11 +256,9 @@ footer.site-footer { border-top: 1px solid var(--line); padding: 24px 0 48px; fo
 fieldset.calc-field { border: none; padding: 0; margin: 0 0 20px; }
 fieldset.calc-field legend.calc-label { padding: 0; }
 
-.btn-calc {
-  font-family: var(--font-body); font-size: 0.95rem; font-weight: 600; color: #fff;
-  background: var(--accent); border: none; border-radius: 6px; padding: 11px 22px; cursor: pointer;
-}
-.btn-calc:hover { background: color-mix(in srgb, var(--accent) 85%, black); }
+.calc-search { margin-bottom: 10px; }
+.calc-search::placeholder { color: var(--muted-2); }
+.calc-progress { font-family: var(--font-mono); font-size: 11px; color: var(--muted-2); margin: -8px 0 16px; }
 
 .calc-result { margin-top: 24px; }
 .calc-card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 20px 22px; }

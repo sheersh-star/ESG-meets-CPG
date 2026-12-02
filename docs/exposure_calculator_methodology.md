@@ -1,6 +1,16 @@
 # Exposure Calculator; methodology
 
-Status: first real pass, live. Written 2026-12-02. Powers `calculator.html`'s two modes. Same discipline as the rest of this console: real data wherever possible, gaps labeled honestly, no invented precision.
+Status: first real pass, live; revised 2026-12-02 for usability. Powers `calculator.html`'s two modes. Same discipline as the rest of this console: real data wherever possible, gaps labeled honestly, no invented precision.
+
+## Usability pass (2026-12-02): three grounded precedents, not guesses
+
+A convenience revision, researched rather than improvised, against three real precedents:
+
+- **EcoVadis Vitals** (a real, quick supplier self-assessment questionnaire) activates or deactivates specific criteria based on a company's own profile (sector, size, geography). Company mode now does the same: ticking a jurisdiction checkbox shows only the pillar questions that jurisdiction actually gates, instead of showing all 5 and banding the rest "Not applicable" after the fact.
+- **Nielsen Norman Group's calculator design guidelines** state plainly that a web calculator should never require a submit button; it should recompute live as the user changes any input. The "Calculate exposure band" button is gone; every control (role, ownership, jurisdiction, each pillar answer) recomputes the result immediately. Both result containers also carry `aria-live="polite"`, per the same guidelines, so the change is announced to screen readers without interrupting typing.
+- **CDP's climate-disclosure platform** autosaves a respondent's progress and shows a running "N of M answered" indicator. This console has no accounts or backend, so the closest honest equivalent is used: `localStorage`, scoped to the visitor's own browser only, never synced or seen by anyone else; and a small progress line ("N of M applicable pillars answered") under the jurisdiction checkboxes.
+
+Product mode also gained a live text filter above the category picker (type "milk" or "paper" to narrow the 73-category list instantly) and remembers the last category viewed, for the same reason: fewer clicks to get back to a result you already wanted.
 
 ## The premise
 

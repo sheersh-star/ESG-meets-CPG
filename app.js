@@ -233,6 +233,34 @@ function openLifecycleCategory(item) {
     });
 }
 
+// Exposure Calculator; shared helpers. A convenience pass grounded in three
+// real precedents: EcoVadis Vitals (a quick questionnaire that activates/
+// deactivates specific criteria by company profile; Company mode's pillar
+// questions now do the same for jurisdiction), Nielsen Norman Group's
+// calculator guidelines (no submit button; live recompute; aria-live result
+// regions), and CDP's disclosure-platform pattern (autosave + a progress
+// indicator; here, a lightweight client-only localStorage equivalent since
+// this console has no backend/accounts).
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  });
+}
+
+var CALC_STORAGE_KEY = 'esg-calc-state-v1';
+function loadCalcState() {
+  try {
+    var raw = localStorage.getItem(CALC_STORAGE_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch (e) { return {}; }
+}
+function saveCalcState(patch) {
+  try {
+    var current = loadCalcState();
+    localStorage.setItem(CALC_STORAGE_KEY, JSON.stringify(Object.assign(current, patch)));
+  } catch (e) { /* fine to lose this across sessions */ }
+}
+
 // Exposure Calculator; Product mode. Reuses the same lifecycle-data/<slug>.html
 // fragments the Life Cycle Manifest already fetches lazily (no new fetch
 // mechanism), parsed client-side for the fields this card needs: the as-is
@@ -241,22 +269,30 @@ function openLifecycleCategory(item) {
 // product_exposure join (product_categories.json x product_commodity_exposure.csv).
 var PRODUCT_CATEGORIES = [];
 
-function renderProductSelect(categories) {
+function renderProductSelect(categories, filterText) {
   var select = document.getElementById('product-select');
   if (!select) return;
   PRODUCT_CATEGORIES = categories;
+  var q = (filterText || '').trim().toLowerCase();
   var byAisle = {};
+  var count = 0;
   categories.forEach(function (c) {
+    if (q && c.title.toLowerCase().indexOf(q) === -1 && c.aisle.toLowerCase().indexOf(q) === -1) return;
     (byAisle[c.aisle] = byAisle[c.aisle] || []).push(c);
+    count++;
   });
   var html = '<option value="">Choose a category&hellip;</option>';
-  Object.keys(byAisle).forEach(function (aisle) {
-    html += '<optgroup label="' + aisle + '">';
-    byAisle[aisle].forEach(function (c) {
-      html += '<option value="' + c.slug + '">' + c.title + '</option>';
+  if (q && !count) {
+    html = '<option value="">No categories match &quot;' + escapeHtml(filterText) + '&quot;</option>';
+  } else {
+    Object.keys(byAisle).forEach(function (aisle) {
+      html += '<optgroup label="' + aisle + '">';
+      byAisle[aisle].forEach(function (c) {
+        html += '<option value="' + c.slug + '">' + c.title + '</option>';
+      });
+      html += '</optgroup>';
     });
-    html += '</optgroup>';
-  });
+  }
   select.innerHTML = html;
 }
 
@@ -324,41 +360,72 @@ function renderProductResult(category, fragment) {
         '<span class="tag">' + category.aisle + '</span>' +
         '<span class="tag">' + category.storage + '</span>' +
       '</div>' +
-      '<div class="calc-card-row"><span class="calc-card-label">As-is hotspot</span>' + (fragment.hotspot || '&mdash;') + '</div>' +
-      '<div class="calc-card-row"><span class="calc-card-label">To-be receipt</span>' + (fragment.receipt || '&mdash;') +
+      '<div class="calc-card-row"><span class="calc-card-label">As-is hotspot</span>' + (fragment.hotspot || 'Not disclosed') + '</div>' +
+      '<div class="calc-card-row"><span class="calc-card-label">To-be receipt</span>' + (fragment.receipt || 'Not disclosed') +
         (fragment.signoff ? ' <span class="calc-signoff">(sign-off: ' + fragment.signoff + ')</span>' : '') + '</div>' +
-      '<div class="calc-card-row"><span class="calc-card-label">Primary circular loop</span>' + (fragment.loop || '&mdash;') + '</div>' +
-      '<div class="calc-card-row"><span class="calc-card-label">Leak to close</span>' + (fragment.leak || '&mdash;') + '</div>' +
+      '<div class="calc-card-row"><span class="calc-card-label">Primary circular loop</span>' + (fragment.loop || 'Not disclosed') + '</div>' +
+      '<div class="calc-card-row"><span class="calc-card-label">Leak to close</span>' + (fragment.leak || 'Not disclosed') + '</div>' +
       '<div class="calc-commodity-block"><p class="calc-card-label">Regulatory commodity exposure</p>' + matchesHtml + '</div>' +
       '<p class="calc-card-link"><a href="lifecycle.html#' + category.slug + '">View full life cycle (as-is / to-be / circular) &rarr;</a></p>' +
     '</div>';
   el.hidden = false;
 }
 
+function selectProductCategory(slug) {
+  var select = document.getElementById('product-select');
+  var result = document.getElementById('product-result');
+  if (!select || !result) return;
+  if (!slug) { result.hidden = true; saveCalcState({ productSlug: '' }); return; }
+  var category = PRODUCT_CATEGORIES.find(function (c) { return c.slug === slug; });
+  if (!category) return;
+  select.value = slug;
+  saveCalcState({ productSlug: slug });
+  result.hidden = false;
+  result.innerHTML = '<p class="lc-loading">Loading&hellip;</p>';
+  fetch('lifecycle-data/' + slug + '.html')
+    .then(function (res) {
+      if (!res.ok) throw new Error('Server responded ' + res.status);
+      return res.text();
+    })
+    .then(function (html) {
+      renderProductResult(category, parseLifecycleFragment(html));
+    })
+    .catch(function (err) {
+      console.error(err);
+      result.innerHTML = '<p class="lc-loading">Could not load this category; try reloading the page.</p>';
+    });
+}
+
 function initProductCalculator() {
   var select = document.getElementById('product-select');
+  var search = document.getElementById('product-search');
   if (!select) return;
-  select.addEventListener('change', function () {
-    var slug = select.value;
-    var result = document.getElementById('product-result');
-    if (!slug) { result.hidden = true; return; }
-    var category = PRODUCT_CATEGORIES.find(function (c) { return c.slug === slug; });
-    if (!category) return;
-    result.hidden = false;
-    result.innerHTML = '<p class="lc-loading">Loading&hellip;</p>';
-    fetch('lifecycle-data/' + slug + '.html')
-      .then(function (res) {
-        if (!res.ok) throw new Error('Server responded ' + res.status);
-        return res.text();
-      })
-      .then(function (html) {
-        renderProductResult(category, parseLifecycleFragment(html));
-      })
-      .catch(function (err) {
-        console.error(err);
-        result.innerHTML = '<p class="lc-loading">Could not load this category; try reloading the page.</p>';
-      });
-  });
+
+  select.addEventListener('change', function () { selectProductCategory(select.value); });
+
+  if (search) {
+    search.addEventListener('input', function () {
+      var previous = select.value;
+      renderProductSelect(PRODUCT_CATEGORIES, search.value);
+      // Keep the current selection visible if it still matches the filter;
+      // the filtered list only ever narrows what's offered, not what's shown.
+      if (previous && select.querySelector('option[value="' + previous + '"]')) {
+        select.value = previous;
+      }
+    });
+  }
+}
+
+// Convenience: restore the last category viewed (localStorage only; never
+// synced, never seen by anyone else) so returning to this tab doesn't mean
+// starting from an empty dropdown every time. Called from load(), after
+// PRODUCT_CATEGORIES is actually populated; initProductCalculator() itself
+// runs before the data fetch resolves, so it can't do this restore directly.
+function restoreProductSelection() {
+  var saved = loadCalcState().productSlug;
+  if (saved && PRODUCT_CATEGORIES.some(function (c) { return c.slug === saved; })) {
+    selectProductCategory(saved);
+  }
 }
 
 // Exposure Calculator; Company mode. Generalizes docs/rating_methodology.md's
@@ -388,30 +455,57 @@ var PILLARS = [
 var BAND_RANK = { exposed: 3, developing: 2, leading: 1 };
 var BAND_LABEL = { leading: 'Leading', developing: 'Developing', exposed: 'Exposed', na: 'Not applicable' };
 
-function renderPillarQuestions() {
+function isPillarApplicable(p, jurisdictions) {
+  return p.jurisdictions.some(function (j) { return jurisdictions.indexOf(j) !== -1; });
+}
+
+// Progressive disclosure, EcoVadis Vitals-style: only show a question for a
+// pillar the current jurisdiction footprint actually gates, instead of
+// showing all 5 and banding the irrelevant ones "Not applicable" after the
+// fact. Re-rendered only when jurisdictions change, not on every keystroke
+// elsewhere in the form (name/role inputs recompute the result directly).
+function renderPillarQuestions(jurisdictions, answers) {
   var el = document.getElementById('pillar-questions');
   if (!el) return;
-  el.innerHTML = PILLARS.map(function (p) {
+  var applicable = PILLARS.filter(function (p) { return isPillarApplicable(p, jurisdictions); });
+  if (!applicable.length) {
+    el.innerHTML = '<p class="calc-card-note">No pillars apply to the selected jurisdiction footprint; check at least one box above.</p>';
+    return;
+  }
+  el.innerHTML = applicable.map(function (p) {
+    var ans = answers[p.key] || 'unknown';
     return '<div class="calc-field">' +
       '<label class="calc-label">' + p.label + '</label>' +
       '<p class="calc-pillar-q">' + p.question + '</p>' +
       '<div class="calc-check-row">' +
-        '<label><input type="radio" name="ans-' + p.key + '" value="yes"> Yes</label>' +
-        '<label><input type="radio" name="ans-' + p.key + '" value="unknown" checked> Unknown</label>' +
-        '<label><input type="radio" name="ans-' + p.key + '" value="no"> No</label>' +
+        '<label><input type="radio" name="ans-' + p.key + '" value="yes"' + (ans === 'yes' ? ' checked' : '') + '> Yes</label>' +
+        '<label><input type="radio" name="ans-' + p.key + '" value="unknown"' + (ans === 'unknown' ? ' checked' : '') + '> Unknown</label>' +
+        '<label><input type="radio" name="ans-' + p.key + '" value="no"' + (ans === 'no' ? ' checked' : '') + '> No</label>' +
       '</div>' +
     '</div>';
   }).join('');
 }
 
+function renderPillarProgress(jurisdictions, answers) {
+  var el = document.getElementById('pillar-progress');
+  if (!el) return;
+  var applicable = PILLARS.filter(function (p) { return isPillarApplicable(p, jurisdictions); });
+  if (!applicable.length) { el.textContent = ''; return; }
+  var answered = applicable.filter(function (p) {
+    var ans = answers[p.key];
+    return ans === 'yes' || ans === 'no';
+  });
+  el.textContent = answered.length + ' of ' + applicable.length + ' applicable pillars answered (unanswered pillars default to Developing / regulatory-exposure-only).';
+}
+
 function computeCompanyBands(role, jurisdictions, answers) {
   return PILLARS.map(function (p) {
-    var applicable = p.jurisdictions.some(function (j) { return jurisdictions.indexOf(j) !== -1; });
+    var applicable = isPillarApplicable(p, jurisdictions);
     var isPrimary = p.primaryFor.indexOf(role) !== -1;
     if (!applicable) {
       return { pillar: p, band: 'na', confidence: null, isPrimary: isPrimary };
     }
-    var ans = answers[p.key];
+    var ans = answers[p.key] || 'unknown';
     var band = ans === 'yes' ? 'leading' : ans === 'no' ? 'exposed' : 'developing';
     var confidence = ans === 'yes' ? 'self-declared' : 'regulatory-exposure-only';
     return { pillar: p, band: band, confidence: confidence, isPrimary: isPrimary };
@@ -452,7 +546,7 @@ function renderCompanyResult(name, role, pillarResults) {
   el.innerHTML =
     '<div class="calc-card">' +
       '<div class="calc-card-head">' +
-        '<h3>' + (name || 'Unnamed company') + '</h3>' +
+        '<h3>' + (name ? escapeHtml(name) : 'Unnamed company') + '</h3>' +
         '<span class="badge ' + overallCls + '">Overall: ' + BAND_LABEL[overall] + '</span>' +
       '</div>' +
       '<p class="calc-card-note">Overall band is the worst (most exposed) band among pillars that apply to the selected jurisdiction footprint. Ownership type is shown for context only, not scored; see <a href="risk.html">Retailer Risk</a> for how ownership structure correlates with disclosure pressure for 14 real companies.</p>' +
@@ -462,22 +556,71 @@ function renderCompanyResult(name, role, pillarResults) {
   el.hidden = false;
 }
 
+var companyAnswers = {};
+
+function getCheckedJurisdictions(form) {
+  return Array.prototype.slice.call(form.querySelectorAll('input[name="jurisdiction"]:checked')).map(function (i) { return i.value; });
+}
+
+function recomputeCompany(form) {
+  var name = document.getElementById('co-name').value.trim();
+  var role = document.getElementById('co-role').value;
+  var ownership = document.getElementById('co-ownership').value;
+  var jurisdictions = getCheckedJurisdictions(form);
+  var results = computeCompanyBands(role, jurisdictions, companyAnswers);
+  renderCompanyResult(name, role, results);
+  renderPillarProgress(jurisdictions, companyAnswers);
+  saveCalcState({
+    companyName: name, companyRole: role, companyOwnership: ownership,
+    companyJurisdictions: jurisdictions, companyAnswers: companyAnswers
+  });
+}
+
 function initCompanyCalculator() {
-  renderPillarQuestions();
   var form = document.getElementById('company-form');
   if (!form) return;
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var name = document.getElementById('co-name').value.trim();
-    var role = document.getElementById('co-role').value;
-    var jurisdictions = Array.prototype.slice.call(form.querySelectorAll('input[name="jurisdiction"]:checked')).map(function (i) { return i.value; });
-    var answers = {};
-    PILLARS.forEach(function (p) {
-      var checked = form.querySelector('input[name="ans-' + p.key + '"]:checked');
-      answers[p.key] = checked ? checked.value : 'unknown';
+
+  // Restore whatever was last entered (localStorage only, this browser
+  // only); the closest this backend-less console can get to CDP's autosave.
+  var saved = loadCalcState();
+  if (saved.companyName) document.getElementById('co-name').value = saved.companyName;
+  if (saved.companyRole) document.getElementById('co-role').value = saved.companyRole;
+  if (saved.companyOwnership) document.getElementById('co-ownership').value = saved.companyOwnership;
+  if (saved.companyJurisdictions) {
+    Array.prototype.forEach.call(form.querySelectorAll('input[name="jurisdiction"]'), function (cb) {
+      cb.checked = saved.companyJurisdictions.indexOf(cb.value) !== -1;
     });
-    var results = computeCompanyBands(role, jurisdictions, answers);
-    renderCompanyResult(name, role, results);
+  }
+  if (saved.companyAnswers) companyAnswers = saved.companyAnswers;
+
+  renderPillarQuestions(getCheckedJurisdictions(form), companyAnswers);
+  recomputeCompany(form);
+
+  // Live recompute; no submit button, per Nielsen Norman Group's calculator
+  // guidelines (never make users click Calculate on a web calculator). The
+  // submit listener only guards against an accidental Enter-key submission.
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+
+  document.getElementById('co-name').addEventListener('input', function () { recomputeCompany(form); });
+  document.getElementById('co-role').addEventListener('change', function () { recomputeCompany(form); });
+  document.getElementById('co-ownership').addEventListener('change', function () { recomputeCompany(form); });
+
+  Array.prototype.forEach.call(form.querySelectorAll('input[name="jurisdiction"]'), function (cb) {
+    cb.addEventListener('change', function () {
+      var jurisdictions = getCheckedJurisdictions(form);
+      renderPillarQuestions(jurisdictions, companyAnswers);
+      recomputeCompany(form);
+    });
+  });
+
+  // Delegated listener: renderPillarQuestions() above rebuilds these radios
+  // whenever jurisdictions change, which would drop a listener bound
+  // directly to them; binding once on the stable container survives that.
+  document.getElementById('pillar-questions').addEventListener('change', function (e) {
+    var name = e.target.name || '';
+    if (name.indexOf('ans-') !== 0) return;
+    companyAnswers[name.slice(4)] = e.target.value;
+    recomputeCompany(form);
   });
 }
 
@@ -496,10 +639,15 @@ function initCalculatorModes() {
     companyBtn.classList.toggle('active', !isProduct);
     productBtn.setAttribute('aria-selected', String(isProduct));
     companyBtn.setAttribute('aria-selected', String(!isProduct));
+    saveCalcState({ mode: mode });
   }
 
   productBtn.addEventListener('click', function () { showMode('product'); });
   companyBtn.addEventListener('click', function () { showMode('company'); });
+
+  // Convenience: reopen on whichever mode was last used, same pattern the
+  // sibling TMICC console already uses for its own tabs.
+  showMode(loadCalcState().mode === 'company' ? 'company' : 'product');
 
   initProductCalculator();
   initCompanyCalculator();
@@ -546,6 +694,7 @@ async function load() {
     renderLandscape(data.political_landscape);
     renderForecast(data.legislative_forecast);
     renderProductSelect(data.product_exposure);
+    restoreProductSelection();
     document.getElementById('sync-time').textContent = 'Synced ' + data.last_updated;
   } catch (err) {
     console.error(err);
